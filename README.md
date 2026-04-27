@@ -25,15 +25,15 @@ Sou estudante de Análise e Desenvolvimento de Sistemas com foco em dados, desen
 
 ## 📊 Estatísticas
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bruno-dpa930418\&show_icons=true\&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=brunodpa930418\&show_icons=true\&theme=tokyonight)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=bruno-dpa930418\&layout=compact\&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=brunodpa930418\&layout=compact\&theme=tokyonight)
 
 ---
 
 ## 🔥 Atividade
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=bruno-dpa930418\&theme=tokyonight)
+![GitHub Streak](https://streak-stats.demolab.com/?user=brunodpa930418\&theme=tokyonight)
 
 ---
 
